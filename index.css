@@ -239,17 +239,21 @@ footer {
     border: 7px solid #A3B18A;
     border-radius: 20px;
 }
-.activity h7 {
-    color: #A3B18A;
-    font-size: 40px;
-    font-family:'Courier New', Courier, monospace;
-    background-color: #f1e0c5;
-    margin-top: 20px;
+.activity h2 {
+    font-size: 30px;
+    color: #636c53;
+}
+.activity h3 {
+    font-size: 28px;
     font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+    color: #A3B18A;
+
+
 }
 .activity p {
     color: #A3B18A;
-    font-size: 26px;
+    font-size: 22px;
     font-family:'Courier New', Courier, monospace;
     background-color: #f1e0c5;
     text-align: center;
@@ -260,17 +264,19 @@ footer {
 
 
 .history-container {
-    display: grid;
+    display: flex;
     grid-template-columns: 1fr 1fr;
     gap: 50px;
     padding: 20px;
     max-width: 1200px;
     margin: 0 auto;
-    align-items: center;
+    align-items: flex-start;
 }
 .history-images {
     display: grid;
     gap: 40px;
+    flex:1;
+    flex-wrap: wrap;
 }
 .history-images img {
     width: 350px;
@@ -282,15 +288,6 @@ footer {
 .history-information {
     text-align: center;
 }
-.history-item h8 {
-    color: #a3b18a;
-    background color:#F1E0C5;
-    font-size: 36px;
-    font-family: 'Courier New', Courier, monospace;
-    margin: 0;
-    padding: 5px;
-    font-weight: bold;
-}
 .history-item p {
     color: #a3b18a;
     background-color: #f1e0c5;
@@ -301,17 +298,25 @@ footer {
     margin: 0 auto;
     padding: 5px;
     margin-bottom: 20px;
+    flex-wrap:wrap;
+}
+.history-item h2 {
+    font-size: 30px;
+    font-weight: bold;
+    color: #636c53;
+    flex-wrap: wrap;
 }
 
 
 
 
 .social-links {
-    display: grid;
+    display: flex;
     gap: 30px;
+    flex-wrap: wrap;
 }
 .social-item{
-    display: grid;
+    display: flex;
     grid-template-columns: 230px 1fr;
     gap: 25px;
     align-items: center;
@@ -405,4 +410,9 @@ footer {
 }
 .contact-form button:hover {
     background-color: white;
+}
+
+nav a:hover {
+    color: #013220;
+    text-decoration: none;
 }

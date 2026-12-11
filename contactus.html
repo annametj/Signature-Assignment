@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang=""en">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -23,29 +23,29 @@
     <div class="social-links">
         <div class="social-item">
             <img src="instagram.png" alt="Instagram Logo">
-            <h9>Visit our Instagram</h9>
+            <h2>Visit our Instagram</h2>
         </div>
 
         <div class="social-item">
             <img src="tiktok.png" alt="TikTok Logo">
-            <h9>Visit our TikTok</h9>
+            <h2>Visit our TikTok</h2>
         </div>
 
         <div class="social-item">
             <img src="email.png" alt="Gmail Logo">
-            <h9> Email us </h9>
+            <h2> Email us </h2>
         </div>
 </div>
 
 <div class="contact-right">
     <div class="address">
-    <h10> Our Address <br> 2 Atlantic Ave <br> Boston, MA 02110</h10>
+    <h2> Our Address <br> 2 Atlantic Ave <br> Boston, MA 02110</h2>
     </div>
 </div>
 
 <div class="contact-form">
-    <h11>Contact Form</h11>
-    <form id="myForm">
+    <h2>Contact Form</h2>
+    <form id="myForm" onsubmit="return validateForm()">
 
         <label for="firstName">First Name:</label>
         <input type="text" id="firstName"
@@ -85,13 +85,23 @@
         <button type="reset">Reset</button>
 
         </form>
+        <script>
+            function validateForm(){
+                let firstName = document.getElementById("firstName").value;
+                let lastName = document.getElementById("lastName").value;
+                let city = document.getElementById("city").value;
+                let zip = document.getElementById("zip").value;
+                let email = document.getElementById("email").value;
+                let subject = document.getElementById("subject").value;
+                let message = document.getElementById("message").value;
+
+                alert("All boxes must be filled out");
+                }
+        </script>
     </div>
-
-
-
 </main>
-</body>
 <footer>
     2026 Anna's Tea Shop. Contact <a href="mailto:metaliaj.a@northeastern.edu"> Anna</a>
 </footer>
+</body>
 </html>
